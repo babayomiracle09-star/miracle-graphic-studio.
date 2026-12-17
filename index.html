@@ -1,75 +1,71 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="description" content="Selected graphic design work by Miracle Babayo — event flyers, promotional posters, invitations and brand visuals.">
-<meta name="theme-color" content="#10131b">
-<title>Miracle Babayo | Graphic Designer</title>
-<style>
-:root{--bg:#0d1017;--panel:#151a24;--panel2:#1c2330;--ink:#f5f4ef;--muted:#a7adba;--line:#2b3342;--lime:#d7ff68;--orange:#ff8b62;--max:1120px}
-*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--ink);font-family:Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif;line-height:1.6}a{color:inherit;text-decoration:none}img{display:block;max-width:100%}.wrap{width:min(var(--max),calc(100% - 44px));margin:auto}
-header{position:sticky;top:0;z-index:20;background:rgba(13,16,23,.88);backdrop-filter:blur(16px);border-bottom:1px solid rgba(255,255,255,.08)}
-.nav{height:76px;display:flex;align-items:center;justify-content:space-between}.brand{display:flex;gap:11px;align-items:center;font-weight:800;letter-spacing:-.04em}.brandmark{width:34px;height:34px;border-radius:11px;background:var(--lime);color:#111;display:grid;place-items:center;font-weight:950}.brand small{display:block;color:var(--muted);font-size:10px;letter-spacing:.16em;text-transform:uppercase;margin-top:-3px}.links{display:flex;align-items:center;gap:28px;color:#c6cad2;font-size:13px}.links a:hover{color:var(--lime)}.nav-cta{background:var(--lime);color:#111!important;padding:11px 17px;border-radius:30px;font-weight:800}
-.menu{display:none;background:none;border:1px solid var(--line);color:white;border-radius:10px;padding:8px 12px;font-size:20px}
-.hero{padding:90px 0 74px;position:relative;overflow:hidden}.hero:after{content:"";position:absolute;width:440px;height:440px;border-radius:50%;background:radial-gradient(circle,rgba(215,255,104,.12),transparent 68%);right:-120px;top:-120px;pointer-events:none}.eyebrow{color:var(--lime);font-size:11px;font-weight:800;letter-spacing:.2em;text-transform:uppercase;display:flex;align-items:center;gap:10px}.eyebrow:before{content:"";width:28px;height:1px;background:var(--lime)}h1{font-size:clamp(48px,8vw,94px);line-height:.99;letter-spacing:-.075em;max-width:850px;margin:25px 0 22px;font-weight:850}h1 span{color:var(--lime)}.hero-copy{max-width:610px;color:#b9bfca;font-size:17px}.hero-bottom{display:flex;align-items:center;gap:16px;flex-wrap:wrap;margin-top:34px}.btn{display:inline-flex;align-items:center;gap:10px;padding:14px 20px;border-radius:30px;font-size:13px;font-weight:800;background:var(--lime);color:#10130d}.btn.secondary{background:transparent;color:var(--ink);border:1px solid #485061}.hero-note{color:var(--muted);font-size:12px}
-.stats{display:flex;gap:42px;margin-top:66px;padding-top:24px;border-top:1px solid var(--line);max-width:660px}.stat strong{display:block;font-size:24px;letter-spacing:-.05em}.stat span{font-size:11px;color:var(--muted);text-transform:uppercase;letter-spacing:.12em}
-section{padding:72px 0}.section-head{display:flex;justify-content:space-between;align-items:end;gap:24px;margin-bottom:30px}.kicker{color:var(--lime);font-size:11px;letter-spacing:.18em;text-transform:uppercase;font-weight:800}.section-head h2{font-size:clamp(32px,5vw,48px);letter-spacing:-.06em;line-height:1.05;margin:10px 0 0}.section-head p{max-width:390px;color:var(--muted);font-size:13px;margin:0}
-.filters{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:25px}.filter{border:1px solid var(--line);background:transparent;color:#c0c5ce;border-radius:30px;padding:9px 15px;font:inherit;font-size:12px;cursor:pointer}.filter.active,.filter:hover{background:var(--lime);border-color:var(--lime);color:#111;font-weight:800}
-.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.project{background:var(--panel);border:1px solid rgba(255,255,255,.07);border-radius:17px;overflow:hidden;transition:transform .25s,border-color .25s}.project:hover{transform:translateY(-5px);border-color:#58634a}.project[hidden]{display:none}.project-image{aspect-ratio:4/4.7;background:#202938;overflow:hidden;position:relative}.project-image img{width:100%;height:100%;object-fit:cover;transition:transform .45s}.project:hover .project-image img{transform:scale(1.035)}.project-info{padding:17px 18px 20px}.project-info h3{margin:0 0 5px;font-size:16px;letter-spacing:-.03em}.project-info p{margin:0;color:var(--muted);font-size:12px}.tagrow{display:flex;justify-content:space-between;gap:10px;margin-top:14px;color:#c6d19d;font-size:10px;text-transform:uppercase;letter-spacing:.1em}.concept-label{position:absolute;top:13px;left:13px;background:var(--lime);color:#111;padding:6px 10px;border-radius:30px;font-size:9px;font-weight:900;letter-spacing:.1em;text-transform:uppercase}
-.concept{height:100%;width:100%;display:flex;align-items:center;justify-content:center;padding:22px;text-align:center;position:relative;overflow:hidden}.concept .big{font-weight:950;line-height:.86;letter-spacing:-.08em;font-size:clamp(34px,4vw,58px)}.concept .small{font-size:9px;letter-spacing:.22em;text-transform:uppercase;margin-top:14px}.concept .circle{position:absolute;border:1px solid currentColor;border-radius:50%;width:210px;height:210px;opacity:.2}.concept .circle.two{width:270px;height:270px}.c1{background:linear-gradient(145deg,#172b48,#0a101e);color:#f5e9ca}.c1 .big span{color:#f4a76e}.c2{background:#f2e7d2;color:#24251f}.c2 .big{font-family:Georgia,serif;font-style:italic;font-weight:600}.c2 .small{color:#9c583d}.c3{background:linear-gradient(145deg,#f6d7c8,#e9a98e);color:#442d37}.c3 .big{font-size:52px}.c3 .shape{position:absolute;width:190px;height:260px;border:2px solid rgba(68,45,55,.25);transform:rotate(25deg);border-radius:50%}
-.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:start}.about-copy{color:#c0c5cf;font-size:15px;max-width:560px}.about-copy p{margin-top:0}.about-copy strong{color:var(--ink)}.about-card{background:var(--panel);border:1px solid var(--line);border-radius:18px;padding:25px}.about-card h3{margin:0 0 17px;font-size:14px}.skill{display:flex;justify-content:space-between;padding:12px 0;border-top:1px solid var(--line);font-size:13px}.skill span:last-child{color:var(--muted);font-size:11px}
-.services{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.service{background:var(--panel);padding:22px;border:1px solid var(--line);border-radius:15px}.service .num{color:var(--lime);font-size:11px;letter-spacing:.15em}.service h3{font-size:17px;margin:20px 0 6px}.service p{font-size:12px;color:var(--muted);margin:0}
-.contact{background:var(--lime);color:#111;border-radius:22px;padding:48px;display:flex;align-items:center;justify-content:space-between;gap:30px}.contact .kicker{color:#465a1c}.contact h2{font-size:clamp(34px,5vw,58px);letter-spacing:-.07em;line-height:1;margin:12px 0}.contact p{max-width:450px;color:#394329;font-size:14px}.contact .btn{background:#111;color:#fff}.contact-links{display:flex;gap:10px;flex-wrap:wrap;margin-top:20px}.contact-links a{font-size:12px;font-weight:700;text-decoration:underline;text-underline-offset:4px}
-footer{padding:30px 0 42px;color:var(--muted);font-size:11px}.footer-inner{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;border-top:1px solid var(--line);padding-top:22px}
-@media(max-width:800px){.grid{grid-template-columns:repeat(2,1fr)}.about-grid{grid-template-columns:1fr;gap:28px}.services{grid-template-columns:1fr 1fr}.section-head{align-items:start;flex-direction:column}.contact{align-items:flex-start;flex-direction:column}}
-@media(max-width:560px){.wrap{width:min(var(--max),calc(100% - 30px))}.nav{height:66px}.menu{display:block}.links{display:none;position:absolute;top:66px;left:0;right:0;background:#111620;padding:18px 22px 22px;flex-direction:column;align-items:stretch;gap:18px;border-bottom:1px solid var(--line)}.links.open{display:flex}.nav-cta{text-align:center}.hero{padding:68px 0 50px}h1{font-size:55px}.hero-copy{font-size:15px}.stats{gap:22px}.stat strong{font-size:21px}section{padding:55px 0}.grid{grid-template-columns:1fr 1fr;gap:10px}.project-info{padding:13px}.project-info h3{font-size:14px}.project-info p{font-size:11px}.tagrow{font-size:8px}.concept .big{font-size:34px}.concept .small{font-size:7px}.services{grid-template-columns:1fr}.contact{padding:30px 24px}.contact h2{font-size:42px}}
-</style>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Graphic design portfolio of Miracle Graphic Studio, featuring birthday flyers, promotional designs and creative visuals by Miracle Babayo.">
+  <title>Miracle Graphic Studio | Design Portfolio</title>
+  <style>
+    :root { --ink:#171717; --muted:#666; --accent:#e6a23c; --paper:#faf9f6; }
+    * { box-sizing:border-box; }
+    body { margin:0; font-family:Arial,Helvetica,sans-serif; color:var(--ink); background:var(--paper); }
+    header { padding:64px 7%; background:#171717; color:white; }
+    header p { color:#d5d5d5; max-width:620px; line-height:1.7; }
+    .brand { color:var(--accent); font-weight:bold; letter-spacing:2px; text-transform:uppercase; }
+    h1 { font-size:clamp(2.2rem,6vw,4.5rem); line-height:1.05; margin:18px 0; }
+    .intro { font-size:1.08rem; }
+    main { max-width:1200px; margin:auto; padding:48px 6%; }
+    .section-heading { display:flex; justify-content:space-between; align-items:end; gap:16px; flex-wrap:wrap; margin-bottom:25px; }
+    h2 { margin:0; font-size:2rem; }
+    .section-heading p { color:var(--muted); margin:6px 0 0; }
+    .gallery { display:grid; grid-template-columns:repeat(auto-fit,minmax(220px,1fr)); gap:22px; }
+    .card { background:white; border-radius:14px; overflow:hidden; box-shadow:0 5px 22px #00000010; }
+    .card img { display:block; width:100%; height:310px; object-fit:contain; background:#eee; }
+    .card h3 { font-size:1rem; margin:14px 15px 17px; }
+    .about { margin-top:55px; padding:30px; background:#f0ece4; border-radius:14px; line-height:1.7; }
+    footer { padding:28px 7%; background:#171717; color:#ddd; text-align:center; }
+    footer a { color:var(--accent); }
+    @media(max-width:520px) { header { padding:45px 6%; } main { padding:35px 5%; } .card img { height:280px; } }
+  </style>
 </head>
 <body>
-<header><div class="wrap nav">
-<a class="brand" href="#top"><span class="brandmark">M</span><span>MIRACLE BABAYO<small>Graphic Designer</small></span></a>
-<button class="menu" id="menu" aria-label="Open navigation" aria-expanded="false">☰</button>
-<nav class="links" id="navLinks"><a href="#work">Work</a><a href="#about">About</a><a href="#services">Services</a><a href="#contact" class="nav-cta">Let's work together ↗</a></nav>
-</div></header>
-<main id="top">
-<div class="wrap hero">
-<div class="eyebrow">Independent graphic designer · Nigeria</div>
-<h1>Good design makes<br>people <span>feel something.</span></h1>
-<p class="hero-copy">I’m Miracle Babayo. I create clear, expressive visuals that help events, people and ideas get noticed — from promotional flyers and posters to birthday designs and invitations.</p>
-<div class="hero-bottom"><a class="btn" href="#work">Explore my work <span>↘</span></a><a class="btn secondary" href="#contact">Contact me ↗</a><span class="hero-note">Available for freelance projects and design opportunities.</span></div>
-<div class="stats"><div class="stat"><strong>5+</strong><span>Selected design pieces</span></div><div class="stat"><strong>3</strong><span>Core design categories</span></div><div class="stat"><strong>2</strong><span>Creative tools</span></div></div>
-</div>
-<section id="work"><div class="wrap">
-<div class="section-head"><div><div class="kicker">Selected projects</div><h2>A few things I’ve made.</h2></div><p>A selection of real design work, alongside a few clearly labelled concept pieces created to explore different styles and briefs.</p></div>
-<div class="filters" role="group" aria-label="Filter projects"><button class="filter active" data-filter="all">All work</button><button class="filter" data-filter="event">Event &amp; ministry</button><button class="filter" data-filter="celebration">Celebrations</button><button class="filter" data-filter="concept">Concept work</button></div>
-<div class="grid">
-<article class="project" data-category="event"><div class="project-image"><img src="assets/deep-life-bible-study.png" alt="Deep Life Bible Study promotional poster"></div><div class="project-info"><h3>Bible Study Promotional Poster</h3><p>Event promotion · typography · information hierarchy</p><div class="tagrow"><span>Client-style project</span><span>01 / 08</span></div></div></article>
-<article class="project" data-category="event"><div class="project-image"><img src="assets/expository-bible-study.png" alt="Expository Bible Study event poster"></div><div class="project-info"><h3>Expository Bible Study</h3><p>Promotional poster · headline treatment · layout</p><div class="tagrow"><span>Previous work</span><span>02 / 08</span></div></div></article>
-<article class="project" data-category="event"><div class="project-image"><img src="assets/revival-poster.png" alt="Miracle Healing Revival event poster"></div><div class="project-info"><h3>Miracle Healing Revival</h3><p>Faith-based event flyer · colour coordination</p><div class="tagrow"><span>Previous work</span><span>03 / 08</span></div></div></article>
-<article class="project" data-category="celebration"><div class="project-image"><img src="assets/prosper-birthday.png" alt="Prosper Matthew birthday greeting design"></div><div class="project-info"><h3>Prosper Matthew — Birthday Design</h3><p>Personalised celebration graphic · photo-led layout</p><div class="tagrow"><span>Previous work</span><span>04 / 08</span></div></div></article>
-<article class="project" data-category="celebration"><div class="project-image"><img src="assets/studio-birthday.png" alt="Miracle Graphic Studio birthday greeting design"></div><div class="project-info"><h3>Birthday Greeting Design</h3><p>Celebration artwork · studio identity · composition</p><div class="tagrow"><span>Previous work</span><span>05 / 08</span></div></div></article>
-<article class="project" data-category="concept"><div class="project-image"><div class="concept c1"><div class="circle"></div><div class="circle two"></div><div><div class="small">The sound of a new season</div><div class="big">RISE<br><span>ABOVE</span></div><div class="small">Creative conference · 2027</div></div></div><span class="concept-label">Self-initiated concept</span></div><div class="project-info"><h3>Rise Above — Event Campaign</h3><p>Concept poster · bold type · high-contrast art direction</p><div class="tagrow"><span>Concept brief</span><span>06 / 08</span></div></div></article>
-<article class="project" data-category="concept"><div class="project-image"><div class="concept c2"><div class="circle"></div><div><div class="small">A little moment, beautifully told</div><div class="big">the<br>little<br>things.</div><div class="small">Lifestyle journal · brand concept</div></div></div><span class="concept-label">Self-initiated concept</span></div><div class="project-info"><h3>The Little Things — Brand Visual</h3><p>Editorial concept · restrained typography · warm palette</p><div class="tagrow"><span>Concept brief</span><span>07 / 08</span></div></div></article>
-<article class="project" data-category="concept"><div class="project-image"><div class="concept c3"><div class="shape"></div><div><div class="small">Celebrate every chapter</div><div class="big">MAKE<br>IT A<br>DAY.</div><div class="small">Celebration campaign · invitation series</div></div></div><span class="concept-label">Self-initiated concept</span></div><div class="project-info"><h3>Make It a Day — Celebration Series</h3><p>Invitation concept · playful layout · colour direction</p><div class="tagrow"><span>Concept brief</span><span>08 / 08</span></div></div></article>
-</div>
-</div></section>
-<section id="about"><div class="wrap about-grid">
-<div><div class="kicker">A little about me</div><h2 style="font-size:clamp(34px,5vw,50px);letter-spacing:-.06em;line-height:1.05;margin:12px 0 20px">Design is where I turn ideas into visuals.</h2>
-<div class="about-copy"><p>I’m a developing graphic designer who enjoys taking an idea, finding the right visual direction and shaping it into something people can understand at a glance.</p><p>My work so far has included event and ministry posters, birthday graphics and formal invitation designs. I pay attention to the details that make a design work: readable text, balanced spacing, thoughtful colour choices and a clear message.</p><p>I use <strong>Canva and Adobe Photoshop</strong>, and I’m continuing to improve with every project. I’m open to feedback, collaboration and opportunities to contribute to a creative team.</p></div></div>
-<div class="about-card"><h3>Tools &amp; strengths</h3><div class="skill"><span>Canva</span><span>Design &amp; layout</span></div><div class="skill"><span>Adobe Photoshop</span><span>Image editing</span></div><div class="skill"><span>Typography</span><span>Visual hierarchy</span></div><div class="skill"><span>Promotional design</span><span>Posters &amp; flyers</span></div><div class="skill"><span>Communication</span><span>Brief-led revisions</span></div></div>
-</div></section>
-<section id="services"><div class="wrap"><div class="section-head"><div><div class="kicker">What I can help with</div><h2>Visuals with a clear purpose.</h2></div><p>Whether you need a one-off design or a consistent set of campaign materials, I can help shape the message into a visual people can connect with.</p></div>
-<div class="services"><div class="service"><div class="num">01 / PROMOTION</div><h3>Flyers &amp; Posters</h3><p>Event announcements, church programmes, campaigns and promotional graphics.</p></div><div class="service"><div class="num">02 / PERSONAL</div><h3>Celebration Designs</h3><p>Birthday graphics, invitations, appreciation posts and special-occasion visuals.</p></div><div class="service"><div class="num">03 / IDENTITY</div><h3>Social Media Graphics</h3><p>Clean, consistent visuals for pages, small businesses and community updates.</p></div></div>
-</div></section>
-<section id="contact"><div class="wrap"><div class="contact"><div><div class="kicker">Have a project in mind?</div><h2>Let’s make<br>something clear.</h2><p>If you’re looking for a designer for a project, internship or creative opportunity, I’d be glad to hear what you have in mind.</p><div class="contact-links"><a href="mailto:babayomiracle09@gmail.com">Email me</a><a href="https://www.linkedin.com/in/miracle-babayo-996378445/" target="_blank" rel="noopener">LinkedIn</a></div></div><a class="btn" href="https://wa.me/2349120806314" target="_blank" rel="noopener">Chat on WhatsApp ↗</a></div></div></section>
-</main>
-<footer><div class="wrap footer-inner"><span>© <span id="year"></span> Miracle Babayo · Miracle Graphic Studio</span><span>Made with care. Always learning, always creating.</span></div></footer>
-<script>
-const menu=document.getElementById('menu'),nav=document.getElementById('navLinks');
-menu.addEventListener('click',()=>{const open=nav.classList.toggle('open');menu.setAttribute('aria-expanded',String(open));menu.textContent=open?'×':'☰'});
-nav.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>{nav.classList.remove('open');menu.setAttribute('aria-expanded','false');menu.textContent='☰'}));
-document.querySelectorAll('.filter').forEach(button=>button.addEventListener('click',()=>{document.querySelectorAll('.filter').forEach(b=>b.classList.remove('active'));button.classList.add('active');const filter=button.dataset.filter;document.querySelectorAll('.project').forEach(card=>{card.hidden=filter!=='all'&&card.dataset.category!==filter})}));
-document.getElementById('year').textContent=new Date().getFullYear();
-</script>
-</body></html>
+  <header>
+    <div class="brand">Miracle Graphic Studio</div>
+    <h1>Creative designs.<br>Made to stand out.</h1>
+    <p class="intro">I’m Miracle Babayo, a graphic designer creating birthday flyers, promotional designs and visual content that help people and brands communicate with style.</p>
+  </header>
+
+  <main>
+    <section>
+      <div class="section-heading">
+        <div>
+          <h2>Selected works</h2>
+          <p>A collection of my recent graphic design projects.</p>
+        </div>
+      </div>
+
+      <div class="gallery">
+        <article class="card"><img src="birthday-aloysius.jpg" alt="Birthday flyer design for Aloysius"><h3>Birthday Flyer — Aloysius</h3></article>
+        <article class="card"><img src="birthday-angelina-emmanuel.jpg" alt="Birthday flyer design for Angelina Emmanuel"><h3>Birthday Flyer — Angelina Emmanuel</h3></article>
+        <article class="card"><img src="birthday-angelina-floral.jpg" alt="Floral birthday flyer design"><h3>Floral Birthday Design</h3></article>
+        <article class="card"><img src="birthday-bol-sum.jpg" alt="Birthday flyer design for Bol Sum"><h3>Birthday Flyer — Bol Sum</h3></article>
+        <article class="card"><img src="birthday-bulus-babayo.jpg" alt="Birthday flyer design for Bulus Babayo"><h3>Birthday Flyer — Bulus Babayo</h3></article>
+        <article class="card"><img src="birthday-innocent.jpg" alt="Birthday flyer design for Innocent"><h3>Birthday Flyer — Innocent</h3></article>
+        <article class="card"><img src="birthday-j-man.jpg" alt="Birthday flyer design for J Man"><h3>Birthday Flyer — J Man</h3></article>
+        <article class="card"><img src="birthday-sen-ridwan-yusuf-pitiko.jpg" alt="Birthday flyer design for Senator Ridwan Yusuf Pitiko"><h3>Birthday Flyer — Sen. Ridwan Yusuf Pitiko</h3></article>
+        <article class="card"><img src="peace-nails-promo-flyer.jpg" alt="Peace Nails promotional flyer"><h3>Promotional Flyer — Peace Nails</h3></article>
+        <article class="card"><img src="welcome-may-miracle-babayo.jpg" alt="Welcome to May graphic design"><h3>Welcome to May Design</h3></article>
+      </div>
+    </section>
+
+    <section class="about">
+      <h2>About the designer</h2>
+      <p>Miracle Graphic Studio is the creative brand of Miracle Babayo. I enjoy turning ideas into clear, attractive designs for celebrations, promotions and personal brands. This portfolio presents selected projects and reflects my continuing growth as a designer.</p>
+    </section>
+  </main>
+
+  <footer>
+    <p>Designed by Miracle Babayo · Miracle Graphic Studio</p>
+  </footer>
+</body>
+</html>
